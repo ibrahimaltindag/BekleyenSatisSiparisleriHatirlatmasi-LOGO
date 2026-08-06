@@ -2,17 +2,6 @@
 
 Bu proje, Logo Tiger veritabanındaki bekleyen satış siparişlerini belirlenen kurallara göre sorgular, sonuçları HTML e-posta ve Excel eki olarak gönderir. Uygulama Windows Service olarak çalışır ve işlem sonuçlarını hem metin dosyasına hem de SQL log tablosuna yazar.
 
-
-## Gereksinimler
-
-- Windows işletim sistemi
-- Visual Studio 2022 veya MSBuild
-- .NET Framework Developer Pack
-- SQL Server erişimi
-- Logo Tiger veritabanına okuma yetkisi
-- SMTP sunucusuna erişim
-- Windows Service kurma yetkisine sahip kullanıcı
-
 ### .NET Framework sürümü
 
 `.NET Framework 4.7.2`
