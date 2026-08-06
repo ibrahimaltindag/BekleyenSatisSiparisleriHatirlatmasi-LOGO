@@ -8,7 +8,7 @@ Bu proje, Logo Tiger veritabanındaki bekleyen satış siparişlerini belirlenen
 
 ## 1. SQL görünümünü hazırlama
 
-Verilen görünüm scripti her Logo firması ve dönemi için uyarlanarak ilgili Logo veritabanında çalıştırılmalıdır.
+Verilen BekleyenSiparislerView.txt içindeki sorgu her Logo firması ve dönemi için uyarlanarak ilgili Logo veritabanında çalıştırılmalıdır.
 
 Değiştirilmesi gereken alanlar:
 
